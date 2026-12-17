@@ -1,4 +1,4 @@
----  
+---
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: ali226/backend:62b0ef368d79d042413c007b9d277a5c7c63cd77
+          image: ali226/backend:a6267b4378d99c35a6d883cdc0585cbca100b5ff
           ports:
             - containerPort: 5000
           env:

@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: ali226/frontend:62b0ef368d79d042413c007b9d277a5c7c63cd77
+          image: ali226/frontend:a6267b4378d99c35a6d883cdc0585cbca100b5ff
           ports:
             - containerPort: 80
 ---
